@@ -1,0 +1,214 @@
+.main {
+  min-height: 100vh;
+  padding: 4rem 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+/* --- HERO SECTION --- */
+.heroSection {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: linear-gradient(135deg, var(--bg-hero), var(--bg-hero-dark));
+  border-radius: 1rem;
+  overflow: hidden;
+  padding: 3rem 4rem;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+  margin-bottom: 2rem;
+}
+
+.decorationTopLeft {
+  position: absolute;
+  top: -50px;
+  left: -50px;
+  width: 150px;
+  height: 150px;
+  border: 1px solid var(--primary-color);
+  border-radius: 50%;
+  opacity: 0.5;
+}
+
+.decorationBottomRight {
+  position: absolute;
+  bottom: -100px;
+  right: 10%;
+  width: 300px;
+  height: 300px;
+  border: 1px solid var(--primary-color);
+  border-radius: 50%;
+  opacity: 0.3;
+}
+
+.heroContent {
+  flex: 1.6;
+  /* Aumentado mais um pouco para equilibrar com a imagem menor */
+  position: relative;
+  z-index: 2;
+}
+
+.heroContent h1 {
+  font-size: 3.5rem;
+  color: #FFFFFF;
+  margin-bottom: 1rem;
+  line-height: 1.2;
+}
+
+.goldText {
+  color: var(--primary-color);
+}
+
+.heroContent p {
+  font-size: 1.25rem;
+  color: #D1D5DB;
+  margin-bottom: 2.5rem;
+  max-width: 90%;
+}
+
+.ctaButtons {
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.btnSecondary {
+  background-color: transparent;
+  color: var(--primary-color);
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.5rem;
+  border: 1px solid var(--primary-color);
+  cursor: pointer;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.2s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btnSecondary:hover {
+  background-color: rgba(212, 175, 55, 0.1);
+  transform: translateY(-2px);
+}
+
+.heroImageContainer {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+  position: relative;
+  z-index: 2;
+}
+
+.heroImage {
+  max-width: 350px;
+  /* Reduzido ainda mais para um visual mais compacto */
+  height: auto;
+  border-radius: 1rem;
+  object-fit: cover;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease;
+}
+
+.heroImage:hover {
+  transform: translateY(-5px);
+}
+
+/* --- HISTORY SECTION --- */
+.historySection {
+  background: #FFFFFF;
+  padding: 3rem;
+  border-radius: 1rem;
+  border: 1px solid var(--border-color);
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  position: relative;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.02);
+}
+
+.historyIconWrapper {
+  flex-shrink: 0;
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  border: 2px solid var(--primary-light);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--primary-color);
+}
+
+.iconBuilding {
+  width: 40px;
+  height: 40px;
+}
+
+.historyContent {
+  flex: 1;
+  padding-right: 4rem;
+  /* Spacing for dots */
+}
+
+.historyContent h2 {
+  font-size: 2rem;
+  color: var(--bg-hero-dark);
+  margin-bottom: 0.5rem;
+}
+
+.historyContent p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: var(--text-muted);
+}
+
+.historyDots {
+  width: 120px;
+  height: 80px;
+  background-image: radial-gradient(var(--primary-light) 2px, transparent 2px);
+  background-size: 15px 15px;
+  opacity: 0.5;
+  flex-shrink: 0;
+}
+
+/* RESPONSIVE */
+@media (max-width: 992px) {
+  .heroSection {
+    flex-direction: column;
+    padding: 3rem 2rem;
+    text-align: center;
+  }
+
+  .heroContent {
+    max-width: 100%;
+    margin-bottom: 3rem;
+  }
+
+  .heroContent p {
+    max-width: 100%;
+  }
+
+  .ctaButtons {
+    justify-content: center;
+  }
+
+  .heroImage {
+    transform: scale(1);
+    transform-origin: center;
+  }
+
+  .historySection {
+    flex-direction: column;
+    text-align: center;
+    padding: 2rem;
+  }
+
+  .historyContent {
+    padding-right: 0;
+  }
+
+  .historyDots {
+    display: none;
+  }
+}

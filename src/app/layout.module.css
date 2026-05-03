@@ -1,0 +1,33 @@
+.navBar {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  background-color: var(--bg-hero-dark);
+  padding: 1rem 4rem;
+  gap: 2rem;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+}
+
+.navLink {
+  color: #FFFFFF;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: color 0.2s ease;
+}
+
+.navLink:hover {
+  color: var(--primary-color);
+}
+
+@media (max-width: 768px) {
+  .navBar {
+    padding: 1rem;
+    justify-content: center;
+  }
+}
